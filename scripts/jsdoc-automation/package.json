@@ -7,8 +7,7 @@
     "module": "dist/index.mjs",
     "types": "dist/index.d.ts",
     "scripts": {
-        "preinstall": "node ./preflight.cjs || true",
-        "build": "node ./preflight.cjs || true; tsup",
+        "build": "tsup",
         "dev": "tsup --watch",
         "start": "node dist/index.js",
         "clean": "rm -rf node_modules dist"
