@@ -1,3 +1,1 @@
-[submodule "characters"]
-	path = characters
-	url = https://github.com/elizaos/characters
+# submodules tracked upstream; characters repo retired
